@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora Smart Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="weather-bg"></div>
+    <div class="overlay-vignette"></div>
+
+    <main class="glass-container">
+        <header>
+            <h1 id="place">Locating...</h1>
+            <p id="date"></p>
+        </header>
+
+        <section class="time-wrapper">
+            <div class="analog-clock">
+                <div class="hand hour" id="hour-hand"></div>
+                <div class="hand min" id="min-hand"></div>
+                <div class="hand sec" id="sec-hand"></div>
+                <div class="center-dot"></div>
+            </div>
+            <div id="digital-time">00:00:00</div>
+        </section>
+
+        <div class="search-bar">
+            <input type="text" id="cityInput" placeholder="Enter city name...">
+            <button onclick="searchCity()">Search</button>
+        </div>
+
+        <section class="weather-info">
+            <img id="icon" src="" alt="">
+            <h2 id="temp">--°C</h2>
+            <p id="condition">Waiting for data...</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
